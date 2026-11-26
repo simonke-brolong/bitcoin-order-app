@@ -47,3 +47,8 @@ Thumbs.db
 server/node_modules
 server/.env
 server/package-lock.json
+# Local MLOps environment and generated files
+/.venv/
+/.pytest_cache/
+__pycache__/
+/ml/artifacts/
